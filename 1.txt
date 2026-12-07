@@ -1,0 +1,5 @@
+cd $env:USERPROFILE\Downloads
+
+git clone https://github.com/beekamai/DeepLiveCam.git
+
+cd DeepLiveCam
