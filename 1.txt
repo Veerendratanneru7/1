@@ -3,3 +3,10 @@
 .\run-cuda.bat
 
 .\venv\Scripts\python.exe run.py --execution-provider cuda
+
+winget install --id Python.Python.3.12 --exact
+
+$py312 = py -3.12 -c "import sys,os; print(os.path.dirname(sys.executable))"
+$env:Path = "$py312;$py312\Scripts;$env:Path"
+
+python --version
