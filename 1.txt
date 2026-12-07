@@ -1,5 +1,5 @@
-cd $env:USERPROFILE\Downloads
+.\install-windows.bat
 
-git clone https://github.com/beekamai/DeepLiveCam.git
+.\run-cuda.bat
 
-cd DeepLiveCam
+.\venv\Scripts\python.exe run.py --execution-provider cuda
